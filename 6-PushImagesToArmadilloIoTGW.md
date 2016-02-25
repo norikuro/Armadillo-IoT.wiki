@@ -4,8 +4,8 @@
 
 6-2. download images from Armadillo IoT GW and use following command on hermit prompt.
 
-  client ip: Armadillo IoT GW hardware
+  _client ip: Armadillo IoT GW hardware_
 
-  tftp server ip: ADTE VM
+  _tftp server ip: ADTE VM_
 
     tftpdl (client ip) (tftp server ip) --blksize=1024 --userland=romfs.img.gz
