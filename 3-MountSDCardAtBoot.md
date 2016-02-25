@@ -28,7 +28,7 @@
 
   append `$(ROMFSINST) -s /etc/init.d/mountsd.sh /etc/rc.d/S100mountsd.sh` after "S99rc.local" section.
 
-  **important: **You need add "tab" before `$(ROMFSINST)`.
+  **important:** You need add "tab" before `$(ROMFSINST)`.
 
             $(ROMFSINST) -s /etc/init.d/misc /etc/rc.d/S99misc
             [ "$(CONFIG_USER_FLATFSD_FLATFSD)" != "y" ] || \
