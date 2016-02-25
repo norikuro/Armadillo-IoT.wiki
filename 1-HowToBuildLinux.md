@@ -57,27 +57,21 @@
 
   At Main Menu, select "Vendor/Product Selection".
 
-
   At Vendor/Product Selection, select "Vendor". And select "AtmarkTechno"
-
 
   At AtmarkTechno Products section, select "Armadillo-IoTG-Std" for Product
 
-
   And Exit the menu, and get back to Main Menu.
-
 
   At Kernel/Library/Defaults Selection, select "Customize Vendor/User Settings (NEW)".
 
-
   Exit and get back to Main Menu, and then Exit the menu.
-
 
   select "Yes" to save your new kernel configuration.
 
-
   At Userland Configuration menu, seletc "Miscellaneous Applications".
 
+  
 
   Build linux kernel and userland image using make command.
 
