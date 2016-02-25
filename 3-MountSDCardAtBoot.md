@@ -9,5 +9,6 @@
 
     /dev/mmcblk0p1		/mnt/sd		vfat	defaults		0 0
 
+  save fstab file.
 
 
