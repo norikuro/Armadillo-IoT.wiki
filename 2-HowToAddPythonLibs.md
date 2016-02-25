@@ -24,3 +24,24 @@
     dpkg -x gobject-introspection_1.46.0-3_armel.deb dpkg_dir
     dpkg -x libgirepository-1.0-1_1.46.0-3_armel.deb dpkg_dir
 
+2-4. copy these packages to romfs directory.
+
+    cp -ar dpkg_dir/* atmark-dist-20160126/romfs
+
+2-5. create pip_dir directory.
+
+    mkdir pip_dir
+
+2-6. install python pip.
+
+    sudo apt-get install python-pip
+
+2-7. install websocket client and linux metrics to pip_dir directory.
+
+    pip install -t pip_dir websocket-client
+    pip install -t pip_dir linux_metrics
+
+2-8. make directory and cp these modules.
+
+    mkdir -p atmark-dist-20160126/romfs/usr/local/lib/python2.7/dist-packages
+    cp -ar pip_dir/* atmark-dist-20160126/romfs/usr/local/lib/python2.7/dist-packages
