@@ -1,6 +1,9 @@
 ## 1. How to build Armadillo Linux
 **1-1. Download following files using wget command on the ATDE console.**
 
+    pwd
+    /home/atmark
+
     wget http://armadillo.atmark-techno.com/files/downloads/armadillo-iot/source/linux-3.14-at6.tar.gz
     wget http://armadillo.atmark-techno.com/files/downloads/armadillo-iot/source/atmark-dist-20160126.tar.gz
     wget http://armadillo.atmark-techno.com/files/downloads/armadillo-wlan/source/driver/AWL13/awl13-3.0.2-3.tar.gz
