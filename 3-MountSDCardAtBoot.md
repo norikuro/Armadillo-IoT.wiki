@@ -1,6 +1,6 @@
 ### 3. How to mount sd card at any boot
 
-3-1. edit fstab.
+**3-1. edit fstab.**
 
     cd atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std/etc
     vi fstab
@@ -11,7 +11,7 @@
 
   save fstab file.
 
-3-2. make start up script.
+**3-2. make start up script.**
 
     cd atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std/etc/init.d
     vi mountsd.sh
@@ -21,7 +21,7 @@
     #!/bin/sh
     mount -a
 
-3-3. configure Makefile in atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std directory
+**3-3. configure Makefile in atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std directory**
 
     cd atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std
     vi Makefile
