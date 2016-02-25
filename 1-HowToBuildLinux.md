@@ -69,9 +69,13 @@
 
   select "Yes" to save your new kernel configuration.
 
-  At Userland Configuration menu, seletc "Miscellaneous Applications".
+  At Userland Configuration menu, selecr "Miscellaneous Applications".
 
-  
+  Deselect java and ruby because these modules are too big when we add python module.
+
+  Select python and stdlib (NEW), 2to3 (NEW).
+
+  Then exit the menu and select "Yes" to save your new kernel configuration.
 
   Build linux kernel and userland image using make command.
 
