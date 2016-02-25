@@ -2,7 +2,7 @@
 
 **5-1. make image**
 
-  **important: you need to finish sections from 1 to 4 already.**
+  **important:** you need to finish sections from 1 to 4 already.
 
     cd atmark-dist-20160126/
     make romfs image
