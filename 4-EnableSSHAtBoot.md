@@ -1,6 +1,6 @@
 ### 4. How to enable ssh and root login at any boot
 
-4-1. enable sshd at any boot.
+**4-1. enable sshd at any boot.**
 
     cd atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std
     vi Makefile
@@ -15,7 +15,7 @@
         $(ROMFSINST) -s /etc/init.d/mountsd.sh /etc/rc.d/S100mountsd.sh
         $(ROMFSINST) -s /etc/init.d/sshd /etc/rc.d/S101sshd
 
-4-2. enable root login
+**4-2. enable root login**
 
     cd atmark-dist-20160126/vendors/AtmarkTechno/Armadillo-IoTG-Std/etc/ssh
     vi sshd_config
