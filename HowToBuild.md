@@ -72,7 +72,7 @@
   At Userland Configuration menu, seletc "Miscellaneous Applications".
 
 
-  Build linux kernel and userland image
+  Build linux kernel and userland image using make command.
 
     make
 
