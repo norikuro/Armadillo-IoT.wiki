@@ -25,20 +25,22 @@
 
 **1-4. Download python patches and apply these patch.**
 
-  cd to user directory `cd atmark-dist-20160126/user`
+  cd to user directory
+    cd atmark-dist-20160126/user
 
-  save current python directory `mv python python.old`
+  save current python directory 
+    mv python python.old
+
+  get python module and decompress it.
 
     wget http://download.atmark-techno.com/misc/forum/1561/atmark-dist-python279.tar.gz
     tar zxf atmark-dist-python279.tar.gz
 
-  after this, 
+  after this, change directory to atmark-dist-20160126 directory.
 
     cd ..
   
-  and get path.
-
-  get python module and decompress it.
+  and get patch.
 
     wget http://download.atmark-techno.com/misc/forum/1561/atmark-dist-v20150727-add-python279.patch
 
