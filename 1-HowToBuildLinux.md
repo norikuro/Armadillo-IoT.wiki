@@ -26,9 +26,11 @@
 **1-4. Download python patches and apply these patch.**
 
   cd to user directory
+
     cd atmark-dist-20160126/user
 
   save current python directory 
+
     mv python python.old
 
   get python module and decompress it.
