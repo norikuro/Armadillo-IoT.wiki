@@ -6,6 +6,6 @@
 
     vi /etc/config/resolv.conf
 
-**3. flash resolv.cong to ROM.**
+**3. flash resolv.conf to ROM.**
 
     flatfsd -s
