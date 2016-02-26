@@ -7,6 +7,8 @@ But first of all you need set hardware time correctly. please see "how to config
   1. use ntpclient
   2. use ntpd
 
+  important: you need ntpd library if you want to use ntpd, please see [1. How to build Armadillo Linux](https://github.com/norikuro/Armadillo-IoT/wiki/1-HowToBuildLinux)
+
 **1. if you want to use ntpclient at every boot, configure `/etc/config/rc.local`**
 
     vi /etc/config/rc.local
