@@ -5,3 +5,5 @@ please follow sections from 1 to 6 to build Armadillo Linux images and push it t
 [1. How to build Armadillo Linux](https://github.com/norikuro/Armadillo-IoT/wiki/1-HowToBuildLinux)
 
 [2. How to add Python libraries](https://github.com/norikuro/Armadillo-IoT/wiki/2-HowToAddPythonLibs)
+
+[3. How to mount sd card at every boot](https://github.com/norikuro/Armadillo-IoT/wiki/3-MountSDCardAtBoot)
