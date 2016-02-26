@@ -24,4 +24,6 @@
         pre-down 3g-monitor stop                                                
         post-down 3g-disconnect         
 
-**3. flash resolv.conf to ROM.**
+**3. flash interfaces to ROM.**
+
+    flatfsd -s
