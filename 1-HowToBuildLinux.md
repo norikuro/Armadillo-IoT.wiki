@@ -69,6 +69,8 @@
 
   And Exit the menu, and get back to Main Menu.
 
+![](https://lh3.googleusercontent.com/7sQVRlVFcdUCHM5Nfh6rRj166__OGKfkjdTBVJK1AB9cDd-1HUZA9Neaz9grX6ubJpsOvfRrvRZy2jSJCF2AqvszPI_94NFOcQvyrjA02MSGEYK_ByJrWtBUV7GgwS0mDp8Ecc9vljic_hxSApWHYRZOFqLRwr1k5wk_1ERJJD2Rh1CmVhf7Dkm5Yl_YNxVIaAbpsKAC8Mf1w3XUSvoJJMg_98b5REdaeFGTYrkYdgCOdpJv_N4n-i7W6X_WnghgqT4vjqKAHb7w_bDu1kXNfIMVDxJ0PE4-r_zP6JqYOUlgXt5vj7jnV3Mur9jZWq-n5ytZDPQi8EuK5jKxsNPGhvf3OfUaaHcl4dYnHWDJpNLOyd-xSoB3FOvQ-u1q1FnwQJYSYudxG-bfZgtFcHQm_Jg1Ilej-RwsrUPsZ6TxYf-x9zad3U74agzw5tWZ8EU8gLm9veYVSM69Fu8_8cvPWZjn8YfsMNkfsFEPhtxD4qc_T87moYMccoDzobZ72aw3a8tK0FgsBVNsudbfCBjlfthVVa64jDLi92Fm6DqX824tdpXOifBLrgoXNj8Vt18Tn5CnAQ=w675-h359-no)
+
   At Kernel/Library/Defaults Selection, select "Customize Vendor/User Settings (NEW)".
 
   Exit and get back to Main Menu, and then Exit the menu.
