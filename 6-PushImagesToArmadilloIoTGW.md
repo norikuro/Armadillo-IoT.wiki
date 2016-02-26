@@ -13,3 +13,13 @@
   e.g.
 
     tftpdl 192.168.1.1 192.168.1.2 --blksize=1024 --userland=romfs.img.gz
+
+  about option:
+
+  bootloader: --bootloader
+
+  kernel --kernel
+
+  userland --userland
+
+  config --config
