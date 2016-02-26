@@ -69,7 +69,11 @@
 
   select "Yes" to save your new kernel configuration.
 
-  At Userland Configuration menu, selecr "Miscellaneous Applications".
+  At Userland Configuration menu, select "Network Applications".
+
+  Select ntpd, ntpq and ntp
+
+  At Userland Configuration menu, select "Miscellaneous Applications".
 
   Deselect java and ruby because these modules are too big when we add python module.
 
