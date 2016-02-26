@@ -6,6 +6,11 @@
 
     vi /etc/config/resolv.conf
 
+  e.g. configure like following...
+
+    search local.com                                                               
+    nameserver 192.168.1.100                                                        
+
 **3. flash resolv.conf to ROM.**
 
     flatfsd -s
