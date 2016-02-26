@@ -85,6 +85,8 @@
 
   At Userland Configuration menu, select "Miscellaneous Applications".
 
+![](https://lh3.googleusercontent.com/CbIC1U7aidZf6ItDHMQF7sMTypVO3nm0TCkvIXFFQNV4aUfmIbFO1na11LGVnbskPrMu_KUgNbgpBhr70INcKyJJIJjWA3r5JQEzSMCSddXS658tKGUL9XeCQOT0RJUJOGJwr2UQ4GvJMpg3woJYW-XGl1qfve-t3cc8bKdN2h11TqEEyX0aObq45zedO5A6LE4k8BDrzicatemjjojeFWYVM4GC__6gaOtBmYi8xcFboEQ0gsNgmsQg2L5Hrl_ZQvHKFeeNBl7T2D788mwCbb4KD5GVn6YBi00iXn2xP9ucxPnJ7IETerVr2S0QXdnJsq9vJMELgnHFCctWw3aGeWhOdOV581JiNIdxdXlspXN0fGRB3n1jDyOu_4_eJKkb2sPCBX_aYQ7xlM_L5kizZTPakvohM6Kunv_mr5EuXrihLgHFhtw0If1gv3QgrCnnMYPfWIJZLEs9tSwAQSNxnp0DrTo9EL_WGrKN9pMwyURLuayMe3yCqmgTzFEQXLM5h4Mj4OFGTirPAo3Utuphko7y40j84Qs9f32wtXhV5zYlueg_eaGmWPWWE99WXIBoJaEKjw=w674-h360-no)
+
   Deselect java and ruby because these modules are too big when we add python module.
 
   Select python and stdlib (NEW), 2to3 (NEW).
