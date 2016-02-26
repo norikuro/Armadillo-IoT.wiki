@@ -9,3 +9,5 @@ please follow sections from 1 to 6 to build Armadillo Linux images and push it t
 [3. How to mount sd card at every boot](https://github.com/norikuro/Armadillo-IoT/wiki/3-MountSDCardAtBoot)
 
 [4. How to enable ssh and root login at every boot](https://github.com/norikuro/Armadillo-IoT/wiki/4-EnableSSHAtBoot)
+
+[5. make image of userland](https://github.com/norikuro/Armadillo-IoT/wiki/5-MakeImage)
