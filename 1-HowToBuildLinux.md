@@ -65,6 +65,8 @@
 
   At AtmarkTechno Products section, select "Armadillo-IoTG-Std" for Product
 
+![](https://lh3.googleusercontent.com/YzI0kzdzFa8U5ekyrfEGfmMxqtvIBpfgxt294z_5fWkwhrC2hpZbUgawMuTdqhkgZHL22xd4LXLA-51z2l2bWyhEtOnQ4OX2oFfdLcoP6d7tHvbZva7b3tMloj5z9Ui4bxXRoq0CCmj5LkhMctmAIXb_p47l0UfzmWg6W9RJDpMVqR5ciUMTbNJUGpLgwy_okhDl0GdDYe5m9DMggwHp3kzWXqwRWpFRUtuwy-xQE6eKakwiFTwOkeb-NrVFEZKpWo-z1cmS4ESU7GJY57xd0hyEC45Er96DK_qu92OKAdr04-0nUqHDxMoA7RUuKN0ykOceMMIX3oNEvpN7Hq4wsU6edH-bszJiWih0SFE8ABGyloKowCAQR-wxADeBiVpc7b4TMqLx7uHfXwFMWtJjG8QXqdLiTrxzQEEDq2mZhmPjchA_YWKU7l68KGoiQse-f5i2SS3fVwudAj6aqv-EuKwXdoskdwqHG53sIZJuFJhcgEpunNjf_ODzj4fH-BDQELfHVnV9Igh9u1QmyPkOD1IrMXh76CnKpszOS3gWlxZ7gO6nI8fpCY6hIXGLXRvb8q6JCQ=w628-h267-no)
+
   And Exit the menu, and get back to Main Menu.
 
   At Kernel/Library/Defaults Selection, select "Customize Vendor/User Settings (NEW)".
