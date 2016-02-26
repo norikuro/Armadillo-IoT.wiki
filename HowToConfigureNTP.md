@@ -15,7 +15,7 @@ But first of all you need set hardware time correctly. please see "how to config
   IP: ntp server ip or FQDN
 
 
-2. if you want to use npd at every boot, create ntp.conf file in `/etc/config`
+**2. if you want to use npd at every boot, create ntp.conf file in `/etc/config`**
 
     vi /etc/config/ntp.conf
 
