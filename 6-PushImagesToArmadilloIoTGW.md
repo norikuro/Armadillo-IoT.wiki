@@ -18,8 +18,8 @@
 
   bootloader: --bootloader
 
-  kernel --kernel
+  kernel: --kernel
 
-  userland --userland
+  userland: --userland
 
-  config --config
+  config: --config
