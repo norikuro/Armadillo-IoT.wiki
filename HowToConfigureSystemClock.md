@@ -11,3 +11,5 @@
 
     hwclock --systohc --utc
 
+  you can see hardware clock with hwclock command
+
