@@ -10,6 +10,9 @@ But first of all you need set hardware time correctly. please see "how to config
 **1. if you want to use ntpclient at every boot, configure `/etc/config/rc.local`**
 
     vi /etc/config/rc.local
+
+  add following line in rc.local file
+
     ntpclient -h IP -s
 
   IP: ntp server ip or FQDN
@@ -22,6 +25,14 @@ But first of all you need set hardware time correctly. please see "how to config
   add following line in ntp.conf file
 
     server ntp.nict.jp
+
+  configure `/etc/config/rc.local`
+
+    vi /etc/config/rc.local
+
+  add following line in rc.local file
+
+    ntpd -c /etc/config/ntp.conf &
 
 
 
