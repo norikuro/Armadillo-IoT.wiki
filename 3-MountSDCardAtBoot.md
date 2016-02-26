@@ -3,7 +3,6 @@
 **3-1. make mount point.**
 
     cd atmark-dist-20160126/romfs/mnt
-
     mkdir sd
 
 **3-2. edit fstab.**
