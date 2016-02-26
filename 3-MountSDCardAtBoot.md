@@ -1,4 +1,4 @@
-### 3. How to mount sd card at any boot
+### 3. How to mount sd card at every boot
 
 **3-1. edit fstab.**
 
