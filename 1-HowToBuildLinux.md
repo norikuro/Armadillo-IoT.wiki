@@ -71,7 +71,7 @@
 
   At Userland Configuration menu, select "Network Applications".
 
-  Select ntpd, ntpq and ntp
+  Select ntpd, ntpdate and ntpq.
 
   At Userland Configuration menu, select "Miscellaneous Applications".
 
