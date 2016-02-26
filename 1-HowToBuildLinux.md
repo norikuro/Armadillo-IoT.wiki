@@ -73,6 +73,8 @@
 
   At Kernel/Library/Defaults Selection, select "Customize Vendor/User Settings (NEW)".
 
+![](https://lh3.googleusercontent.com/sl2CNpoCq5z6iomZAVy4tsUKzd11rjQP0udPXc7F6ygljGGHOryQHxifxlGCWu0X_kyzmi0CkKccRbO_aMmIe1Sk48e0LfIDpo6kdfP60Ym-5is1cRQVJmlNjiR4Bp2LFpb78ivWz6FAyPy0GAQEytRRjAbT5wPLDENOUAGqVcXEoKQjMOmkxO94CFzo8EwlM4D0b-LdFyqUAsnLoWFMfL5Ff51DiVJQ34YJm3i83rGlg1TisltweJUdSv7rDgAnn4TgTq_kJ8wE68_CPPcHA4_Y6DU6NMZxcRQk-Ln4eHVmck4B5RDyvC3tEfT-0uMckYcWGHfj3HWmPvaWsa8Zi-mMQKAywBf1mTT-4-ql5wMax0a2NscFZR549nKQ25KDlkkpzB4n4jr4dkDsI6IyXpxs-3fy-GBPO6zSYsZYsgNRIkoCRSrqOb4NkQOSrPIiIWobJPqBZTP2uMTHWMBWtfxT3xOKupomhxBV1pkxqKml8Ef8obGPg1W-IBZ0ScWJTKH3EEl5DwPzaG_zIJjQL9M4-iLmHTbASfz4VWSOCE9goeU-5CqKcvX2SAEKSljNIHnPdQ=w674-h360-no)
+
   Exit and get back to Main Menu, and then Exit the menu.
 
   select "Yes" to save your new kernel configuration.
