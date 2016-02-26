@@ -89,6 +89,8 @@
 
   Deselect java and ruby because these modules are too big when we add python module.
 
+![](https://lh3.googleusercontent.com/mmr8ma8QSb2PHE8XvCbmbl9vCnJDAswFMFR_oL-v7n-L-Hh4ryc-rns8YSB76wtd8ETb_eejuJj3o8499TGt4Iax-TVYKgStJ9yvFR8pwBdDICGDemuukHoBXaekWcESBH4pkoNzp_oZpdVhLktYeyq98BjUNyBpECwCfu-ZBn8PcENuouB1bBy12TqtujjBY8QTHRYEImpwwZ4nO9PBK8qW7pXoMdwnTcxtiMULB5qt4Wxx9nLwh1y1BFRyYC8KjCSCVMSYtYDe5ltDSRWn30R4wMJRffDAbgD_-7LG6gjQO3Eb57ixbA0zdJ5QLLPcMH-qHBgyIB6uEUajZG3M8MyiBYR9Wjah0vk_-JUc46w82N7NXv7FqN6_VICFjab0vPtKVJD5WmvRnSym2hE_8RVYjlOcxH2EatQldmwhgagXYDNXDnjP1SCWF2kz_Mh-kjax82zWrQXtiLl1u6hlBmX4inW8BHN5pN9rEg-3ursHtLMD81Zl8IzoWYxOrmmhpx-5cZDJfZ5BBSYMpynFWTez6U6p-tl4HHPYIBIig3JGxmYjSWxh2kRlCcwivxpBq3O0Ew=w674-h359-no)
+
   Select python and stdlib (NEW), 2to3 (NEW).
 
   Then exit the menu and select "Yes" to save your new kernel configuration.
