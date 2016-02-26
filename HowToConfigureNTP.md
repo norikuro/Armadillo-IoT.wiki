@@ -17,6 +17,9 @@ But first of all you need set hardware time correctly. please see "how to config
 
   IP: ntp server ip or FQDN
 
+  flash interfaces to ROM.
+
+    flatfsd -s
 
 **2. if you want to use npd at every boot, create ntp.conf file in `/etc/config`**
 
@@ -33,6 +36,10 @@ But first of all you need set hardware time correctly. please see "how to config
   add following line in rc.local file
 
     ntpd -c /etc/config/ntp.conf &
+
+  flash interfaces to ROM.
+
+    flatfsd -s
 
 
 
