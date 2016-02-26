@@ -23,3 +23,5 @@
         post-up 3g-monitor start                                                
         pre-down 3g-monitor stop                                                
         post-down 3g-disconnect         
+
+**3. flash resolv.conf to ROM.**
