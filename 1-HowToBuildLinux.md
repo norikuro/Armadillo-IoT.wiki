@@ -57,7 +57,7 @@
 
   At Main Menu, select "Vendor/Product Selection".
 
-![](https://drive.google.com/file/d/0B7n2EQvwT5uDN2NvU2FIQS1naDA/view?usp=sharing)
+![test](https://drive.google.com/open?id=0B7n2EQvwT5uDN2NvU2FIQS1naDA)
 
   At Vendor/Product Selection, select "Vendor". And select "AtmarkTechno"
 
