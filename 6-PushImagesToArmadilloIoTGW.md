@@ -9,3 +9,7 @@
   _tftp server ip: ADTE VM_
 
     tftpdl (client ip) (tftp server ip) --blksize=1024 --userland=romfs.img.gz
+
+  e.g.
+
+    tftpdl 192.168.1.1 192.168.1.2 --blksize=1024 --userland=romfs.img.gz
