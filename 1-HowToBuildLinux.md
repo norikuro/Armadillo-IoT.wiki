@@ -61,7 +61,7 @@
 
   At Vendor/Product Selection, select "Vendor". And select "AtmarkTechno"
 
-![](https://photos.google.com/photo/AF1QipO-DRklPWizi_lyzb3uwoafYA7pxmcmn8l9cBY0)
+![](https://lh3.googleusercontent.com/-y-KmnTzTNnPzjghBbA-W96QEzfD0eE06VG50e7cEkWjZHH1nIuIadG3u-R-DHxF3HU_9nYgFTZQcIgufFd09E8UAR3Og_vpZFqeCHerePJCakTqq4XOxEs2Y2SHJx-IXkqhPf8d4-ZhAx_9rrfug7rHxZlKoIfeMG67UXYyAPie055SlSjv4H_PhpoS70zsJravunB2aLsiFXb3emeRTAwBvDmbkq3R5DT38Cwnr2bUFWrwbMt6t8PWg2D049nOpNUHIh4scZKzKCFpcSdzDeLY94r9Yq95N_HUgmFwwBhrnNc1ByOptg9Vho9xoX_rkZMYBHT6UE4ssQn7CA6hH3dFMXvWcwi7Rj1EeMqUeb0Ve110lPepk2LFU3ePanAbknvmPNUjeozFL3YBYlGRhlUsyZIn8yMvdGp33ksC3CDSwUeN3XgSIRHlv098VQaEID_l-gkdmu1JKwwe_5nC4qgBmMK_RiDHTy34sepa0cTz_MMJAGNW4TzwvblMj5C86UovBJDCz1-WJm3alrq39FG0qP_1PHuv7dmOu4Mybo61RSF11WDwAC93CtfEHSKp6s0p7Q=w676-h358-no)
 
   At AtmarkTechno Products section, select "Armadillo-IoTG-Std" for Product
 
