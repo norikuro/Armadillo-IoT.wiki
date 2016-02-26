@@ -61,6 +61,8 @@
 
   At Vendor/Product Selection, select "Vendor". And select "AtmarkTechno"
 
+![](https://photos.google.com/photo/AF1QipO-DRklPWizi_lyzb3uwoafYA7pxmcmn8l9cBY0)
+
   At AtmarkTechno Products section, select "Armadillo-IoTG-Std" for Product
 
   And Exit the menu, and get back to Main Menu.
